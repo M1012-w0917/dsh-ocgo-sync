@@ -1978,6 +1978,38 @@
         "max": "max"
       }
     },
+    "muse-ember-1.1-free": {
+      "id": "muse-ember-1.1-free",
+      "name": "Muse Ember 1.1 Free",
+      "api": "openai-responses",
+      "provider": "opencode-go",
+      "baseUrl": "https://opencode.ai/inference/go/openai/v1",
+      "reasoning": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0
+      },
+      "contextWindow": 1048576,
+      "maxTokens": 270000,
+      "compat": {
+        "sessionAffinityFormat": "openai-nosession"
+      },
+      "thinkingLevelMap": {
+        "off": null,
+        "minimal": "minimal",
+        "low": "low",
+        "medium": "medium",
+        "high": "high",
+        "xhigh": "xhigh",
+        "max": null
+      }
+    },
     "crouton-alpha-free": {
       "id": "crouton-alpha-free",
       "name": "Crouton Alpha Free",
