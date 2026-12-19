@@ -906,6 +906,25 @@
       "contextWindow": 1000000,
       "maxTokens": 128000
     },
+    "jev-1.16": {
+      "id": "jev-1.16",
+      "name": "jev-1.16",
+      "api": "openai-completions",
+      "provider": "opencode-go",
+      "baseUrl": "https://opencode.ai/inference/go/openai/v1",
+      "reasoning": false,
+      "input": [
+        "text"
+      ],
+      "cost": {
+        "input": 0,
+        "output": 0,
+        "cacheRead": 0,
+        "cacheWrite": 0
+      },
+      "contextWindow": 1000000,
+      "maxTokens": 128000
+    },
     "hy3": {
       "id": "hy3",
       "name": "Hy3",
